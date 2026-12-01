@@ -1,0 +1,26 @@
+.services {
+  padding: 60px 0;
+  background-color: whitesmoke;
+}
+.services__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.services__header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.services__title {
+  margin: 0 0 12px;
+  color: darkblue;
+  font-size: 32px;
+}
+
+.services__description {
+  margin: 0;
+  color: olive;
+  font-size: 18px;
+}
